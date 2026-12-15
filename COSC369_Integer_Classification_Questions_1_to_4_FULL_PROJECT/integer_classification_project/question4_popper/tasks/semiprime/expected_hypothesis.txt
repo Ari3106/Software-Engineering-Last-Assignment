@@ -1,0 +1,5 @@
+A likely minimal learned hypothesis is:
+
+semiprime(A):-two_total_factors(A).
+
+Actual Popper output may use different variable names or an equivalent rule.

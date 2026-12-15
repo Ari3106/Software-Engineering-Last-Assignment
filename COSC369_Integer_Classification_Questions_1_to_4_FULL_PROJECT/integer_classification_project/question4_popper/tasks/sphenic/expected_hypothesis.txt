@@ -1,0 +1,5 @@
+A likely minimal learned hypothesis is:
+
+sphenic(A):-three_distinct_factors(A),all_exponents_one(A).
+
+Actual Popper output may use different variable names or an equivalent rule.

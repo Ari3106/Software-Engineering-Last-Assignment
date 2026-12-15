@@ -1,0 +1,17 @@
+% Training examples for sphenic/1.
+% 105 is held out for unseen testing.
+
+neg(sphenic(7)).
+neg(sphenic(12)).
+neg(sphenic(15)).
+neg(sphenic(16)).
+neg(sphenic(27)).
+pos(sphenic(30)).
+neg(sphenic(36)).
+pos(sphenic(42)).
+neg(sphenic(49)).
+neg(sphenic(60)).
+pos(sphenic(66)).
+pos(sphenic(70)).
+neg(sphenic(77)).
+neg(sphenic(121)).

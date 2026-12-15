@@ -1,0 +1,11 @@
+Load:
+consult('question1_prolog/integer_classifier.pl').
+
+Queries:
+classifications(49, Classes).
+prime(N).
+prime_power(N).
+semiprime(N).
+sphenic(N).
+square_free(N).
+run_tests.

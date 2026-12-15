@@ -1,0 +1,5 @@
+A likely minimal learned hypothesis is:
+
+prime_power(A):-one_distinct_factor(A),has_exponent_gt_one(A).
+
+Actual Popper output may use different variable names or an equivalent rule.

@@ -1,0 +1,16 @@
+integer,classifications
+7,prime; square_free
+12,none
+15,semiprime; square_free
+16,prime_power
+27,prime_power
+30,sphenic; square_free
+36,none
+42,sphenic; square_free
+49,prime_power; semiprime
+60,none
+66,sphenic; square_free
+70,sphenic; square_free
+77,semiprime; square_free
+105,sphenic; square_free
+121,prime_power; semiprime
